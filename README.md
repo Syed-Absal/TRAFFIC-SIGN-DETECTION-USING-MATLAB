@@ -6,3 +6,6 @@ Traffic sign detection using CNNs enables accurate real-time recognition for ADA
 
 #STOP SIGN
 ![image alt](https://github.com/Syed-Absal/TRAFFIC-SIGN-DETECTION-USING-MATLAB/blob/ae41daa18168fd7f5ca9e8f9877d8ba1b3e8ef8b/WhatsApp%20Image%202026-03-29%20at%2011.11.45%20PM.jpeg)
+
+#STOP SIGN
+![image alt](https://github.com/Syed-Absal/TRAFFIC-SIGN-DETECTION-USING-MATLAB/blob/8894e1bc51a3fa4c44b5657b686029fa9b7a331f/image.png)
